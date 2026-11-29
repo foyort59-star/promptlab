@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PromptLab</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Bibliothèque Supabase -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- En-tête -->
+    <header>
+        <h1>PromptLab</h1>
+        <p>Découvre et partage les meilleurs prompts IA.</p>
+    </header>
+
+    <main>
+
+        <!-- Bibliothèque -->
+        <h2>Bibliothèque de prompts</h2>
+
+        <!-- Recherche -->
+        <input
+            type="text"
+            id="recherche"
+            placeholder="Rechercher un prompt..."
+        >
+
+        <!-- Filtre -->
+        <select id="categorie">
+
+            <option value="toutes">Toutes les catégories</option>
+            <option value="Etudes">Études</option>
+            <option value="Programmation">Programmation</option>
+            <option value="Redaction">Rédaction</option>
+            <option value="Productivite">Productivité</option>
+
+        </select>
+
+        <!-- Nombre de résultats -->
+        <p id="nombre">Chargement des prompts...</p>
+
+        <!-- Liste des prompts -->
+        <section id="bibliotheque">
+
+            <!-- Prompt 1 -->
+            <article class="carte" data-categorie="Etudes">
+
+                <h3>Réviser efficacement</h3>
+
+                <p>Un assistant pour apprendre ses cours.</p>
+
+                <p class="prompt">
+                    Agis comme un professeur et explique-moi ce cours simplement avec des exemples.
+                </p>
+
+                <button class="copier">
+                    Copier le prompt
+                </button>
+
+            </article>
+
+            <!-- Prompt 2 -->
+            <article class="carte" data-categorie="Programmation">
+
+                <h3>Apprendre à coder</h3>
+
+                <p>Comprendre un langage informatique.</p>
+
+                <p class="prompt">
+                    Apprends-moi à programmer progressivement avec des exercices adaptés à mon niveau.
+                </p>
+
+                <button class="copier">
+                    Copier le prompt
+                </button>
+
+            </article>
+
+            <!-- Prompt 3 -->
+            <article class="carte" data-categorie="Redaction">
+
+                <h3>Améliorer un texte</h3>
+
+                <p>Corriger et améliorer une rédaction.</p>
+
+                <p class="prompt">
+                    Corrige mon texte et explique les erreurs sans changer mon style d'écriture.
+                </p>
+
+                <button class="copier">
+                    Copier le prompt
+                </button>
+
+            </article>
+
+            <!-- Prompt 4 -->
+            <article class="carte" data-categorie="Productivite">
+
+                <h3>Organiser sa semaine</h3>
+
+                <p>Créer un planning de travail.</p>
+
+                <p class="prompt">
+                    Crée un planning hebdomadaire équilibré selon mes objectifs et mes disponibilités.
+                </p>
+
+                <button class="copier">
+                    Copier le prompt
+                </button>
+
+            </article>
+
+        </section>
+
+        <!-- Messages -->
+        <p id="message"></p>
+
+        <!-- Formulaire de publication -->
+        <h2>Proposer un prompt</h2>
+
+        <p>
+            Partage tes meilleurs prompts avec toute la communauté !
+        </p>
+
+        <form id="formulaire">
+
+            <input
+                type="text"
+                id="titre"
+                placeholder="Nom du prompt"
+                maxlength="80"
+                required
+            >
+
+            <input
+                type="text"
+                id="description"
+                placeholder="Description du prompt"
+                maxlength="200"
+                required
+            >
+
+            <textarea
+                id="textePrompt"
+                placeholder="Écris ton prompt ici..."
+                maxlength="5000"
+                required
+            ></textarea>
+
+            <select id="nouvelleCategorie" required>
+
+                <option value="Etudes">Études</option>
+                <option value="Programmation">Programmation</option>
+                <option value="Redaction">Rédaction</option>
+                <option value="Productivite">Productivité</option>
+
+            </select>
+
+            <button type="submit">
+                Publier mon prompt
+            </button>
+
+        </form>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>PromptLab - Projet open source</p>
+    </footer>
+
+</body>
+</html>

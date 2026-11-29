@@ -1,0 +1,102 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #10131c;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 40px;
+    background: #1c2233;
+}
+
+header h1 {
+    color: #8b9cff;
+}
+
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 25px;
+}
+
+input, select {
+    padding: 12px;
+    margin: 5px;
+    border-radius: 6px;
+    border: none;
+}
+
+input {
+    width: 60%;
+}
+
+.carte {
+    background: #1c2233;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+.carte h3 {
+    color: #8b9cff;
+}
+
+.prompt {
+    background: #10131c;
+    padding: 12px;
+    border-radius: 6px;
+    overflow-wrap: anywhere;
+}
+
+button {
+    background: #6479ed;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4359ce;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #999;
+}
+
+.carte.cache {
+    display: none;
+}
+
+form {
+    background: #1c2233;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+form input, form select, form textarea {
+    display: block;
+    width: 90%;
+    margin: 12px 0;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    box-sizing: border-box;
+}
+
+form textarea {
+    height: 100px;
+    font-family: Arial;
+    resize: vertical;
+}
+
+#message {
+    color: #8b9cff;
+}
